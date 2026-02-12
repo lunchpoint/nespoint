@@ -1,0 +1,22 @@
+{
+    "name": "Lunch Point Pro",
+    "short_name": "LunchPoint",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#000000",
+    "theme_color": "#facd15",
+    "description": "Sistema de gestión para restaurantes",
+    "orientation": "any",
+    "icons": [
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/1046/1046784.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/1046/1046784.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

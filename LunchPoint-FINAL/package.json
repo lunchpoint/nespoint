@@ -1,0 +1,20 @@
+{
+  "name": "lunch-point-pro-v2",
+  "version": "1.0.0",
+  "description": "Restaurant management app with inventory control",
+  "source": "index.html",
+  "scripts": {
+    "start": "parcel",
+    "build": "parcel build index.html --dist-dir dist --no-cache"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1",
+    "firebase": "^10.0.0",
+    "parcel": "^2.9.3"
+  },
+  "devDependencies": {
+    "process": "^0.11.10"
+  }
+}
